@@ -25,3 +25,4 @@
 To get started with the latest version of ERC20-Token-Approval-Revoker, please visit the releases page to download the appropriate build for your operating system:
 
 [📦 Access Releases](../../releases)
+ 
